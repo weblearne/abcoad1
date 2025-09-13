@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+  <style>
+  body{
+    background-color: rgb(47, 83, 114);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+ 
+  }
+
+ .profile{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+.profile img{
+    width: 80px;
+    height: 90px;
+    border-radius: 30px;
+}
+.profile h2{
+    font-family: Arial black;
+    margin-top: -4px;
+} 
+    .profile p{
+      margin-top: -4px;
+    }
+  .profile button{
+      border: none;
+      background-color: blue;
+      color:white;
+      width:80px;
+      height: 25px;
+      border-radius:10px;
+      cursor: pointer;
+  }
+  .profile button:hover{
+      background-color: green;
+      color: white;
+  }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="basiru.jpg" alt="">
+    <h2>BASIRU LAWAN</h2>
+    <p>Student | Web Learner</p>
+    <button id="button" onclick="showMessage()">Add Friend</button>
+  </div>
+
+  <!-- EVENT LISTENER -->
+<script>
+  const button = document.getElementById('button');
+
+//  function showMessage(){
+//   alert('Congratulation You have been followed Web Learner');
+//  }
+    button.addEventListener('click', () =>{
+      button.innerHTML = "Cancel"; 
+    } );
+
+</script>
+</body>
+</html>
